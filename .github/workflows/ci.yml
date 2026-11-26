@@ -7,7 +7,7 @@ on:
 
 env:
   AWS_REGION: ap-northeast-2
-  ECR_REPOSITORY: user=73-webapp
+  ECR_REPOSITORY: user73-webapp
   GITOPS_REPO: ${{ github.repository_owner }}/polytech-gitops
 
 jobs:
